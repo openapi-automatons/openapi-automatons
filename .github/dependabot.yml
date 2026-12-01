@@ -8,3 +8,8 @@ updates:
     commit-message:
       prefix: "fix"
       include: "scope"
+    ignore:
+      # semantic-release 26 requires Node >= 26.13, but CI runs on Node 24.
+      # Remove this once CI moves to Node 26.
+      - dependency-name: "semantic-release"
+        update-types: ["version-update:semver-major"]
