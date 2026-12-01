@@ -76,6 +76,5 @@ jobs:
       - name: Publish
         run: yarn semantic-release
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HUSKY: 0
