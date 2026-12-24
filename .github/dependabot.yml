@@ -7,7 +7,17 @@ updates:
       interval: "daily"
     commit-message:
       prefix: "fix"
+      # Dev dependencies never reach the published package, so updating them
+      # must not cut a release.
+      prefix-development: "chore"
       include: "scope"
+    groups:
+      # These pin each other's exact version, so updating one at a time never
+      # resolves and Dependabot silently gives up.
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
     ignore:
       # semantic-release 26 requires Node >= 26.13, but CI runs on Node 24.
       # Remove this once CI moves to Node 26.
