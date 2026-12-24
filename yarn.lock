@@ -37,10 +37,10 @@
   dependencies:
     js-yaml "^5.4.1"
 
-"@automatons/validator@^2.2.53":
-  version "2.2.53"
-  resolved "https://registry.yarnpkg.com/@automatons/validator/-/validator-2.2.53.tgz#e22bd9dbc055de8554822a3a28fdf965035970b4"
-  integrity sha512-vWO0auTJteQgJi3VLNWK/e2D4A3i6RbqoYi7s9/DQn3RbVOVb9hcoeBlMfzlBaV8fTZGmPOC3qycYeDImB6sAQ==
+"@automatons/validator@^2.2.75":
+  version "2.2.75"
+  resolved "https://registry.yarnpkg.com/@automatons/validator/-/validator-2.2.75.tgz#aecc92af573bbbb1706997381bfab1e59c4e4219"
+  integrity sha512-YDVYODcF6n++T5y2yCfB1r8z0DyOh3tv4qrs6kNlTMRzNegWhbpN8psQiR1ZVOedFJn5qR5yywPl3PHLXgxMAw==
   dependencies:
     "@hyperjump/browser" "^1"
     "@hyperjump/json-schema" "^1"
