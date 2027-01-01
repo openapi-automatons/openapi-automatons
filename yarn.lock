@@ -30,12 +30,12 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/tools@^2.2.49":
-  version "2.2.49"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.49.tgz#c0bb5fe0fdb209d5a1ac538392552dc63c93695d"
-  integrity sha512-QxJtA8DLc2raleRBjrklDM2sLocKqkSCjjsF8tX9d2AH1Cc+ccwsGm1HpluzYCpK1MUi/LzsiV6m6ujtJ7uyfQ==
+"@automatons/tools@^2.2.80":
+  version "2.2.80"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.80.tgz#0e1fca5ea0925bdcf9ebd96d6d95d05ddfca265c"
+  integrity sha512-Z/RsRgas+5fBJJL69xov6jgbSQi9Ic2qzfMbBdxtscRxY63O2yj5iCd6GnSjEpvClc+h5C36E2ILu0SDl7Tayw==
   dependencies:
-    js-yaml "^5.4.1"
+    js-yaml "^5.6.1"
 
 "@automatons/validator@^2.2.78":
   version "2.2.78"
@@ -3203,10 +3203,10 @@ js-yaml@^4.1.0:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.4.1:
-  version "5.6.2"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.2.tgz#eb10649a999799cf8564de745dbf0e15165c8bda"
-  integrity sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==
+js-yaml@^5.6.1:
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.7.0.tgz#2320f969980715fef690367d69adbd3d1b327913"
+  integrity sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==
   dependencies:
     argparse "^3.0.3"
 
